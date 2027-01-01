@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midnight in New York, a free game for the Mac</title>
+<meta name="description" content="Walk and fly through New York City by day, at sunset, at Christmas and on New Year's Eve. A free game for Macs with an M2 chip or newer.">
+<meta property="og:title" content="Midnight in New York">
+<meta property="og:description" content="Walk and fly through New York City. Free for the Mac.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://quangng2000.github.io/midnight-in-new-york/">
+<meta property="og:image" content="https://quangng2000.github.io/midnight-in-new-york/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hours.css">
+</head>
+<body>
+<header class="hero">
+  <img src="img/hero.jpg" width="2560" height="1440" alt="The Brooklyn Bridge and Lower Manhattan lit up at night" fetchpriority="high">
+  <div class="hero-text">
+    <h1>Midnight in New York</h1>
+    <p>Walk and fly through the city, from a bright afternoon to the last second of the year.</p>
+    <a class="button" href="#download">Download free for Mac</a>
+    <p class="fine">M2 chip or newer, macOS 15 or later. Every picture on this page was taken in the game.</p>
+  </div>
+</header>
+<main>
+  <section class="hour day">
+    <div class="words"><p class="clock">3:00 pm</p><h2>Start high above the harbor</h2>
+      <p>Glide past the Statue of Liberty and over the towers, then come down to the sidewalk and keep walking.</p></div>
+    <img class="wide" src="img/liberty.jpg" width="2000" height="1125" loading="lazy" alt="The Statue of Liberty by day with Manhattan across the water">
+    <div class="pair">
+      <img src="img/washington.jpg" width="1400" height="788" loading="lazy" alt="A visitor in front of the arch in Washington Square">
+      <img src="img/park.jpg" width="1400" height="788" loading="lazy" alt="Central Park between the buildings, seen from the air">
+    </div>
+  </section>
+  <section class="hour sunset">
+    <div class="words"><p class="clock">7:42 pm</p><h2>Stay for the sunset</h2>
+      <p>Turn the clock with one key and watch the light change. Some evenings the sun goes down right at the end of 42nd Street.</p></div>
+    <img class="wide" src="img/promenade.jpg" width="2400" height="790" loading="lazy" alt="The skyline of Lower Manhattan against a golden evening sky">
+    <div class="pair">
+      <img src="img/street42.jpg" width="1400" height="788" loading="lazy" alt="People on 42nd Street in the last orange light">
+      <img src="img/dumbo.jpg" width="1400" height="788" loading="lazy" alt="The Manhattan Bridge between brick warehouses in DUMBO">
+    </div>
+  </section>
+  <section class="hour night">
+    <div class="words"><p class="clock">10:00 pm</p><h2>See the lights come on</h2>
+      <p>Look out over Midtown from Top of the Rock, or find K-town still busy on 32nd Street.</p></div>
+    <img class="wide" src="img/midtown.jpg" width="2000" height="1109" loading="lazy" alt="Midtown Manhattan at night with the Empire State Building">
+  </section>
+  <section class="hour winter">
+    <div class="words"><p class="clock">December</p><h2>Press C for Christmas</h2>
+      <p>Snow on the roofs, winter coats on everybody, and a tree waiting at Rockefeller Center.</p></div>
+    <img class="wide" src="img/rockefeller.jpg" width="2000" height="1125" loading="lazy" alt="People in winter coats in the snow near the tree at Rockefeller Center">
+    <div class="pair">
+      <img src="img/winterpark.jpg" width="1400" height="788" loading="lazy" alt="Manhattan and Central Park under snow">
+      <img src="img/winterempire.jpg" width="1400" height="788" loading="lazy" alt="The Empire State Building lit in red and green at night">
+    </div>
+  </section>
+  <section class="hour midnight">
+    <div class="words"><p class="clock">12:00 am</p><h2>Be there when the ball drops</h2>
+      <p>Press N and you are in the crowd on Times Square, 80 seconds before midnight.</p></div>
+    <img class="tall" src="img/midnight.jpg" width="1375" height="1440" loading="lazy" alt="Confetti falls on the crowd in Times Square at midnight">
+  </section>
+  <section class="plain" id="play">
+    <h2>What you can do</h2>
+    <dl>
+      <div><dt>Walk or fly</dt><dd>Stroll down a street, or rise from the sidewalk until you see the whole city.</dd></div>
+      <div><dt>Go anywhere on the map</dt><dd>Open the map, click a spot and go there. 25 places are only a key away.</dd></div>
+      <div><dt>Choose the hour</dt><dd>Morning, sunset or the middle of the night, whenever you like.</dd></div>
+      <div><dt>Be somebody else</dt><dd>Press J on foot and see the city as another New Yorker.</dd></div>
+    </dl>
+  </section>
+  <section class="plain" id="download">
+    <h2>Download</h2>
+    <div>
+    <p>Version 1.0.0, free. The game is 10.3 GB, too big for one file on GitHub, so it comes in six parts.</p>
+    <ol>
+      <li>Get all seven files into your Downloads folder, and wait until every one has finished.
+        <p class="files" id="files"><a href="https://github.com/quangng2000/midnight-in-new-york/releases/latest">Open the list of files on GitHub</a></p></li>
+      <li>Open the Terminal app, paste this line and press Return. It checks the parts and puts the game together.
+        <div class="command"><code id="command">cd ~/Downloads &amp;&amp; shasum -a 256 -c SHA256SUMS.txt &amp;&amp; cat Midnight-in-New-York.tar.part* | tar -xf -</code><button type="button" id="copy">Copy</button></div></li>
+      <li>Move Midnight in New York to your Applications folder and open it. The first start takes a minute or two.</li>
+    </ol>
+    <p>The game is not notarized by Apple, so macOS may block it the first time. If you trust it, click Done, open System Settings, Privacy &amp; Security, and choose Open Anyway.</p>
+    </div>
+    <div>
+    <h3>Your Mac needs</h3>
+    <ul><li>An M2 chip or newer. M1 and Intel Macs cannot run it.</li><li>macOS 15 or later</li><li>24 GB of memory or more is advised</li><li>About 25 GB of free disk space for the installation</li></ul>
+    <p>So far it has only been tested on one Mac, an M4 Pro with 48 GB. <a href="https://github.com/quangng2000/midnight-in-new-york/issues">Tell us how it runs on yours</a>.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <p><a href="https://github.com/quangng2000/midnight-in-new-york#readme">All controls and known issues</a> <a href="https://github.com/quangng2000/midnight-in-new-york/blob/main/CREDITS.txt">Credits and licenses</a></p>
+  <p>Map data © OpenStreetMap contributors, ODbL 1.0. This game uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Some pictures, films, 3D shapes, movements, music and sounds were made with the help of AI tools.</p>
+  <p>An unofficial fan project. Names of shops, brands and buildings belong to their owners. None of them sponsors, endorses or is connected with this game.</p>
+</footer>
+<script src="js/download.js"></script>
+</body>
+</html>

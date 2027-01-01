@@ -2,7 +2,16 @@
 
 A free game for the Mac: walk and fly through New York City by day, at sunset, at Christmas and on New Year's Eve.
 
-**[Download the latest version](../../releases/latest)**
+**[See the game and download it](https://quangng2000.github.io/midnight-in-new-york/)** or go straight to the [latest version](../../releases/latest).
+
+[![The Brooklyn Bridge and Lower Manhattan at night](docs/img/hero.jpg)](https://quangng2000.github.io/midnight-in-new-york/)
+
+| | |
+|---|---|
+| ![The Statue of Liberty by day](docs/img/liberty.jpg) | ![Sunset on 42nd Street](docs/img/street42.jpg) |
+| ![Christmas at Rockefeller Center](docs/img/rockefeller.jpg) | ![Midtown at night](docs/img/midtown.jpg) |
+
+Every picture was taken in the game.
 
 ## What you need
 

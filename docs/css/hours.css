@@ -1,0 +1,23 @@
+/* Each section has the light of its hour; the page gets darker as the day goes on. */
+.hour { background: var(--sky); color: var(--on); padding: clamp(4rem, 9vw, 8rem) var(--edge); display: grid; gap: clamp(1rem, 2vw, 1.75rem); }
+.words { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3rem; row-gap: 0.9rem; align-items: end; margin-bottom: 1rem; }
+.words h2, .words > p:last-child { grid-column: 2; }
+.words > p:last-child { max-width: 46ch; font-size: 1.2rem; }
+.clock { grid-row: 1 / span 2; align-self: end; color: var(--hand); font-size: clamp(3.4rem, 11vw, 9.5rem); letter-spacing: -0.035em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: inherit; }
+.day { --sky: #d5e3ec; --on: #14212b; --hand: #2c6486; }
+.sunset { --sky: #f0b35c; --on: #2b1606; --hand: #7a3208; }
+.night { --sky: #0a0b10; --on: var(--ink); --hand: #ffc24b; }
+.winter { --sky: #e9eef2; --on: #1b2530; --hand: #a32430; }
+.midnight { --sky: #150a26; --on: var(--ink); --hand: #ff7ad9; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); }
+.midnight .words { display: grid; grid-template-columns: 1fr; }
+.midnight .words > *, .midnight .words > p:last-child { grid-column: 1; grid-row: auto; }
+.midnight .clock { font-size: clamp(3.4rem, 9vw, 8rem); }
+
+@media (max-width: 46rem) {
+  .words, .midnight { grid-template-columns: 1fr; }
+  .words > *, .words h2, .words > p:last-child { grid-column: 1; grid-row: auto; }
+  .hour { padding-inline: 0; }
+  .words { padding-inline: var(--edge); }
+  .pair { grid-template-columns: 1fr; }
+}
