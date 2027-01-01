@@ -1,0 +1,168 @@
+# Midnight in New York
+The real New York, to walk and fly through
+
+# The city
+Map data © OpenStreetMap contributors, Open Database License 1.0, https://www.openstreetmap.org/copyright
+Houses, streets, trees and street furniture: open data of the City of New York, https://opendata.cityofnewyork.us
+Photographs of the ground from the air: New York State, https://gis.ny.gov
+Heights of the land: U.S. Geological Survey, 3D Elevation Program, https://www.usgs.gov/3dep
+The map data made from OpenStreetMap for this game is available under the same licence on request from its publisher.
+Some pictures, films, 3D shapes, movements, music and sounds were made with the help of AI tools.
+Names of shops, brands and buildings belong to their owners. None of them sponsors, endorses or is connected with this game.
+
+# The engine
+This game uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+
+# The sounds
+Recordings under Creative Commons Attribution, with thanks to those who made them.
+They were cut, cleaned, mixed or changed in pitch for this game.
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/   CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Sounds of Vehicle Internal Combustion Engines, Dejan Ciric and Marko Milivojcevic, doi 10.5281/zenodo.18777405, CC BY 4.0, edited
+Vehicle Pass-by Measurements in Simplified Roadside Wall Configurations, Chalotorn Moehlmann, Lukas Aspoeck, Janina Fels, doi 10.5281/zenodo.21469910, CC BY 4.0, edited
+MAVD-traffic dataset, Pablo Zinemanas, Pablo Cancela, Martin Rocamora, doi 10.5281/zenodo.4741232, CC BY 4.0, edited
+Impulse response Alcuin College, University of York: www.openairlib.net, CC BY 4.0, edited
+Impulse response Troller's Gill: www.openairlib.net, CC BY 4.0, edited
+Impulse response Innocent Railway Tunnel: www.openairlib.net, CC BY 4.0, edited
+"Urban Soundscapes of the World" by Bert De Coensel, Dick Botteldooren, Kang Sun and Timothy Van Renterghem (Ghent University), https://doi.org/10.5281/zenodo.10106181, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), shortened and mixed
+"Lex Ave Ambience, NYC" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+"Traffic noise next to the New York Public Library" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+"walking to union square" by escht (archive.org), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), edited
+"Early Morning at Prospct Park" by philipkimsound (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+"East River waves" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+"Traffic on the Williamsburg Bridge" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+"F train is coming" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+"Harlem Thunderstorm" by Dia Dipasupil (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+"Workers shovel snow off the sidewalk" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+"Wait, audible crosswalk signal" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+"Loud construction site on 5th Ave" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+renault kangoo 1.6 16v exterior passby slow 40kmph mono NTG3.wav, Soundholder, https://freesound.org/people/Soundholder/sounds/425649/, CC BY 3.0, edited
+cars in motion passby gas engine truck medium speed mono NTG3.wav, Soundholder, https://freesound.org/people/Soundholder/sounds/425526/, CC BY 3.0, edited
+NYC Manhole Cover.wav, sjpicket2, https://freesound.org/people/sjpicket2/sounds/360843/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+NYC_bus_idle.wav, gezortenplotz, https://freesound.org/people/gezortenplotz/sounds/44791/, CC BY 3.0, edited
+Bus Step Lowering FS.wav, Sailor55, https://freesound.org/people/Sailor55/sounds/87316/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+bicycle passing 002 150809_01.wav, klankbeeld, https://freesound.org/people/klankbeeld/sounds/376518/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+NYCsubway_chimes.wav, flcellogrl, https://freesound.org/people/flcellogrl/sounds/194785/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+Ventilation System, Depew Place, Carlo Patrao, https://archive.org/details/aporee_55469_63408, CC BY 3.0, edited
+Opening Garage Doors.wav, earthsounds, https://freesound.org/people/earthsounds/sounds/101480/, CC BY 3.0, edited
+sh_shop_door_bell_openclose.wav, shall555, https://freesound.org/people/shall555/sounds/72197/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+interior walla cafe voices dishes clinks.aif, dcaudio, https://freesound.org/people/dcaudio/sounds/17118/, CC BY 3.0, edited
+A Restaurant in Chinatown, Carlo Patrao, https://archive.org/details/aporee_45099_51239, CC BY 3.0, edited
+MEAT SIZZLE.wav, Ch0cchi, https://freesound.org/people/Ch0cchi/sounds/15292/, CC BY 3.0, edited
+gas stove 1.wav, StarRock, https://freesound.org/people/StarRock/sounds/24222/, CC BY 3.0, edited
+20071229.cooing.wav, dobroide, https://freesound.org/people/dobroide/sounds/45922/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+Street Vendors at Canal Street, Carlo Patrao, https://archive.org/details/aporee_53316_60922, CC BY 3.0, edited
+sleigh bells.wav, reinsamba, https://freesound.org/people/reinsamba/sounds/139053/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+FP_Footsteps_Boots_Concrete_Floor.wav, cmusounddesign, https://freesound.org/people/cmusounddesign/sounds/72030/, from FSD50K, doi 10.5281/zenodo.4060432, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+Footsteps-Step_Ladder-Metal-02.wav, D W (now DWOBoyle), https://freesound.org/people/D%20W/sounds/152792/, from FSD50K, doi 10.5281/zenodo.4060432, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+Footsteps-Step_Ladder-Metal-06-Up.wav, D W (now DWOBoyle), https://freesound.org/people/D%20W/sounds/152796/, from FSD50K, doi 10.5281/zenodo.4060432, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+Urban Soundscapes of the World: Bert De Coensel, Dick Botteldooren, Kang Sun, Timothy Van Renterghem (Ghent University), doi 10.5281/zenodo.10106181, CC BY 4.0, edited
+mrogalsky, Early morning Stanton St, Lower East Side (radio aporee), CC BY 3.0, edited
+Carlo Patrao, Saturday afternoon at Central Park (radio aporee), CC BY 3.0, edited
+Carlo Patrao, Blizzard winds in Ridgewood, Queens (radio aporee), CC BY 3.0, edited
+Carlo Patrao, FDR Drive (radio aporee), CC BY 3.0, edited
+Carlo Patrao, The Fountain Beauty, NYPL (radio aporee), CC BY 3.0, edited
+Carlo Patrao, Church of Saint Agnes, Midtown (radio aporee), CC BY 3.0, edited
+Siren of a fire engine in New York: davidmenke (CC BY 3.0), from FSD50K, doi 10.5281/zenodo.4060432, edited
+Pigeons taking off.wav, Glaneur de sons, https://freesound.org/people/Glaneur%20de%20sons/sounds/104954/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited; from FSD50K, doi 10.5281/zenodo.4060432
+Sidewalk Noise with Car Breaks Squeeks.wav, synthetic-oz, https://freesound.org/people/synthetic-oz/sounds/162735/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited; from FSD50K, doi 10.5281/zenodo.4060432
+20060308.brakes.wav, dobroide, https://freesound.org/people/dobroide/sounds/16768/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited; from FSD50K, doi 10.5281/zenodo.4060432
+Small group of people laughing 5, jorickhoofd, https://freesound.org/people/jorickhoofd/sounds/179993/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited; from FSD50K, doi 10.5281/zenodo.4060432
+Loose Chuckles, jorickhoofd, https://freesound.org/people/jorickhoofd/sounds/180296/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited; from FSD50K, doi 10.5281/zenodo.4060432
+truck brakes.flac, Corsica_S, now tim.kahn, https://freesound.org/people/Corsica_S/sounds/22885/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited; from FSD50K, doi 10.5281/zenodo.4060432
+2017 Sonata Hybrid Horn.wav, DomainHunter, https://zenodo.org/records/4060432, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited; the original page on freesound was deleted; from FSD50K, doi 10.5281/zenodo.4060432
+2010 Corolla Horn.wav, DomainHunter, https://zenodo.org/records/4060432, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited; the original page on freesound was deleted; from FSD50K, doi 10.5281/zenodo.4060432
+BusIdling.wav, timdrussell, now drumuse, https://freesound.org/people/timdrussell/sounds/51834/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited; from FSD50K, doi 10.5281/zenodo.4060432
+Crowd Talking.wav, barrigan, https://freesound.org/people/barrigan/sounds/60688/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited; from FSD50K, doi 10.5281/zenodo.4060432
+Laugh-Porto-19_07_2009.wav, emilia, https://freesound.org/people/emilia/sounds/76097/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited; from FSD50K, doi 10.5281/zenodo.4060432
+birds_early_morning_5.flac, Zabuhailo, https://freesound.org/people/Zabuhailo/sounds/194515/, from FSD50K, doi 10.5281/zenodo.4060432, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited
+"Basketball court, Rosemary Park, Ridgewood" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+front ST_NYC pigeons up in city amb.wav, mitchellsounds, https://freesound.org/people/mitchellsounds/sounds/149391/, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) in FSD50K, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) on the page, edited; from FSD50K, doi 10.5281/zenodo.4060432
+"Hurricane Deck, Staten Island Ferry" by Carlo Patrao (radio aporee / archive.org), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), edited
+Countdown: xtrgamr (CC BY 3.0, https://creativecommons.org/licenses/by/3.0/), from FSD50K, doi 10.5281/zenodo.4060432, edited
+
+# Free recordings, with the same thanks
+"Walking on Times Square", field recording by Piotrek Zyla via radio aporee (public domain)
+"Walking south on 6th Avenue", field recording by Piotrek Zyla via radio aporee (public domain)
+"Saturday night rush hour, 8th Avenue and 42nd Street", field recording by Peter Stets via radio aporee (public domain)
+"Herald Square, ice cream truck and police", field recording by Peter Stets via radio aporee (public domain)
+"Calm Williamsburg", field recording by Piotrek Zyla via radio aporee (public domain)
+"Night garden, Williamsburg", field recording by Piotrek Zyla via radio aporee (public domain)
+"Saint Nicholas Park Ambience, Harlem", field recording by Dia Dipasupil via radio aporee (public domain)
+"Central Park walk on Labour Day", field recording by Piotrek Zyla via radio aporee (public domain)
+"Evening on the Hudson, creaking docks", field recording by Peter Stets via radio aporee (public domain)
+"57th Street subway platform", field recording by Peter Stets via radio aporee (public domain)
+"Subway station in the rain, Kingston-Throop", field recording by Peter Stets via radio aporee (public domain)
+"The Edge, Hudson Yards", field recording by Peter Stets via radio aporee (public domain)
+"Grand Central Station", field recording by o.metz via radio aporee (public domain)
+1083 close PD siren, Piotrek Zyla, https://archive.org/details/aporee_63719_73383, Public Domain Mark 1.0
+MISC_Police_Siren_Various_Stationary_001.wav, conleec, https://freesound.org/people/conleec/sounds/159754/, CC0 1.0
+MISC_Police_Siren_Wailer_Static_001.wav, conleec, https://freesound.org/people/conleec/sounds/159753/, CC0 1.0
+AMB_Siren_Police_Misc_Stationary_001.wav, conleec, https://freesound.org/people/conleec/sounds/159743/, CC0 1.0
+SIRENS.wav, drewkelly, https://freesound.org/people/drewkelly/sounds/117181/, CC0 1.0
+2013 Dodge Charger Car Horn .wav, jmpeeples, https://freesound.org/people/jmpeeples/sounds/331542/, CC0 1.0
+2000 Nissan Maxima Car Horn.wav, jmpeeples, https://freesound.org/people/jmpeeples/sounds/331540/, CC0 1.0
+1108 distant sirens + close horns, Piotrek Zyla, https://archive.org/details/aporee_63719_73409, Public Domain Mark 1.0
+bus pass.wav, allanh15, https://freesound.org/people/allanh15/sounds/353178/, CC0 1.0
+Bus Pop, lauramellis, https://freesound.org/people/lauramellis/sounds/263116/, CC0 1.0
+WaHi Airbrakes blast.mp3, chripei, https://freesound.org/people/chripei/sounds/393663/, CC0 1.0
+1082 close garbage truck, Piotrek Zyla, https://archive.org/details/aporee_63719_73382, Public Domain Mark 1.0
+truck backup beeps, tambascot, https://freesound.org/people/tambascot/sounds/196567/, CC0 1.0
+bicycle-bell_01.wav, newagesoup, https://freesound.org/people/newagesoup/sounds/383596/, CC0 1.0
+Bike wheel, coasting, medium speed.wav, SpliceSound, https://freesound.org/people/SpliceSound/sounds/218300/, CC0 1.0
+NYC_Subway, ding dong door opening sound.aif, carroll27, https://freesound.org/people/carroll27/sounds/187314/, CC0 1.0
+hissing_gas - zischendes gas.wav, Taberius, https://freesound.org/people/Taberius/sounds/327534/, CC0 1.0
+noisy ventilation fan.WAV, thedapperdan, https://freesound.org/people/thedapperdan/sounds/118767/, CC0 1.0
+barking across street.wav, Yuval, https://freesound.org/people/Yuval/sounds/196127/, CC0 1.0
+leaving walk.aif, trip2000, https://freesound.org/people/trip2000/sounds/52285/, CC0 1.0
+Staten Island Ferry Horn, nathanvladimirovich, https://freesound.org/people/nathanvladimirovich/sounds/261847/, CC0 1.0
+queen-mary-2_NY-2.wav, skitchscharff, https://freesound.org/people/skitchscharff/sounds/252865/, CC0 1.0
+Fireworks, distant, MrAuralization, https://freesound.org/people/MrAuralization/sounds/213240/, CC0 1.0
+Chicago Rapid Transit - The L, Griffin Sound Design, from the Sonniss GDC 2017 Game Audio Bundle
+Ford Ltd Crown Victoria 1990, Pole Position, from the Sonniss GDC 2017 Game Audio Bundle
+Ambiences 1, Studio238, from the Sonniss GDC 2017 Game Audio Bundle
+Busy Streets Ambience, Articulated Sounds, from the Sonniss GDC 2018 Game Audio Bundle
+Ultimate Bare Feet Expansion, Joshua Reinhardt, from the Sonniss GDC 2018 Game Audio Bundle
+The Sounds of New York City, Sounds Visual, from the Sonniss GDC 2018 Game Audio Bundle
+Musical Oddities - Bells, Whistles, Horns, Percussion and More, The Chris Alan, from the Sonniss GDC 2018 Game Audio Bundle
+Ambisonic Crowds, 2496SoundEffects, from the Sonniss GDC 2019 Game Audio Bundle
+Surround At The Show 1 5.1 - 2, 2496SoundEffects, from the Sonniss GDC 2019 Game Audio Bundle
+44.1 General Library, InspectorJ, from the Sonniss GDC 2019 Game Audio Bundle
+AMBISONICS A - Quite NYC, Coll Anderson, from the Sonniss GDC 2020 Game Audio Bundle
+Dodge Ram 1500 HEMI SUV 2014, Pole Position, from the Sonniss GDC 2020 Game Audio Bundle
+Fireworks Malta, Sound Villain, from the Sonniss GDC 2020 Game Audio Bundle
+Ice Hockey, Sun-Smile-Island, from the Sonniss GDC 2020 Game Audio Bundle
+Footsteps, Wav Junction Sound Effects, from the Sonniss GDC 2020 Game Audio Bundle
+paving_10c_startassneakers_run.wav, sturmankin, https://freesound.org/people/sturmankin/sounds/273113/, from FSD50K, doi 10.5281/zenodo.4060432, CC0 1.0
+Footstep_Metal_1.wav, GiocoSound, https://freesound.org/people/GiocoSound/sounds/421134/, from FSD50K, doi 10.5281/zenodo.4060432, CC0 1.0
+Footstep_Metal_Crouch_1.wav, GiocoSound, https://freesound.org/people/GiocoSound/sounds/421147/, from FSD50K, doi 10.5281/zenodo.4060432, CC0 1.0
+0129_Walking on Metal 1.wav, hello_flowers, https://freesound.org/people/hello_flowers/sounds/39473/, from FSD50K, doi 10.5281/zenodo.4060432, CC0 1.0
+"13122023CorsoCarloRosselli1MS, a suitcase on stone pavement, Carrara", field recording by isyizhou via radio aporee (public domain)
+"235TrolleyPulllingWheelnoiseShoesCreaking01", field recording by Andreas Usenbenz via radio aporee (public domain)
+Wind: Equality_X12, ritacataludo (CC0), from FSD50K, doi 10.5281/zenodo.4060432
+wjiang, Arlo Hotel Room, Midtown (radio aporee), public domain
+Jets: cliftonmcarlson (CC0), from FSD50K, doi 10.5281/zenodo.4060432
+Police sirens: goose278 (CC0), from FSD50K, doi 10.5281/zenodo.4060432
+Police sirens: conleec (CC0), from FSD50K, doi 10.5281/zenodo.4060432
+busSnd_001.wav, tec studios, now tec_studio, https://freesound.org/people/tec%20studios/sounds/107272/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+carhorn.wav, ipears1, https://freesound.org/people/ipears1/sounds/118070/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+autotuer2.wav, baujahr66, https://freesound.org/people/baujahr66/sounds/157256/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+PassingMoped01.wav, Pingel, https://freesound.org/people/Pingel/sounds/3185/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+camry horn.wav, vacuumfan7072, https://freesound.org/people/vacuumfan7072/sounds/322130/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+Car Door Opening and Closing 03.wav, DCPoke, https://freesound.org/people/DCPoke/sounds/387981/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+Car Door Open and Close 01.wav, DCPoke, https://freesound.org/people/DCPoke/sounds/387983/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+3 people laughing together.mp3, rwan0731, https://freesound.org/people/rwan0731/sounds/399089/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+laughs, wrc4all, https://freesound.org/people/wrc4all/sounds/403058/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+car door outside.wav, NicoTech, now AdrianoAnjos, https://freesound.org/people/NicoTech/sounds/404300/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+Car door open and close.wav, happy_boozer, https://freesound.org/people/happy_boozer/sounds/411526/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+slow_pull_up_and_stop.wav, bketnick, https://freesound.org/people/bketnick/sounds/54510/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+Scooter.wav, suonidigenova, https://freesound.org/people/suonidigenova/sounds/55035/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+tourist_laughing.wav, suonidigenova, https://freesound.org/people/suonidigenova/sounds/55061/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+Car Horn.wav, bsumusictech, https://freesound.org/people/bsumusictech/sounds/83465/, CC0 1.0; from FSD50K, doi 10.5281/zenodo.4060432
+"Yangjae Dakjip, Seoul" by pyha.bamseom (radio aporee / archive.org), Public Domain Mark 1.0, edited
+"Mercado Democratia, Quetzaltenango" by Jean-François Cavro (radio aporee / archive.org), Public Domain Mark 1.0, edited
+GullsChatter.wav, LouisDirector, https://freesound.org/people/LouisDirector/sounds/331685/, from FSD50K, doi 10.5281/zenodo.4060432, CC0 1.0
+6AM Pile Driver, Locopomo (now AlphabetDust), https://freesound.org/people/Locopomo/sounds/412401/, from FSD50K, doi 10.5281/zenodo.4060432, CC0 1.0
+Jackhammer;close .wav, HonorHunter, https://freesound.org/people/HonorHunter/sounds/271662/, from FSD50K, doi 10.5281/zenodo.4060432, CC0 1.0
+flaggstaff_cord.wav, aerror, https://freesound.org/people/aerror/sounds/181936/, from FSD50K, doi 10.5281/zenodo.4060432, CC0 1.0
+"Drummers in Central Park, The Mall", field recording by david.j.pitt via radio aporee (public domain)
